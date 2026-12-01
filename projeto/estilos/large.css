@@ -1,0 +1,57 @@
+
+/* TELAS MAIORES */
+
+@media screen and (min-width: 700px) {
+
+    header {
+        flex-wrap: nowrap;
+    }
+
+    #menu-button {
+        display: none;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-end;
+        align-items: center;
+        width: auto;
+        margin-top: 0;
+        gap: 10px;
+    }
+
+    nav a {
+        padding: 10px 15px;
+    }
+
+    .hero {
+        padding: 90px 40px;
+    }
+
+    .hero h2 {
+        font-size: 2.5rem;
+    }
+
+    #servicos {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .sobre-resumo,
+    .dicas-destaque {
+        padding: 60px 40px;
+    }
+
+    #areas-atuacao {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+#lista-tratamentos {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+#lista-dicas,
+.dica-aparelho {
+    grid-template-columns: repeat(2, 1fr);
+}
+}
