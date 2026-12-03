@@ -1,5 +1,7 @@
 
-/* CONFIGURAÇÕES GERAIS */
+/* ==============================
+   CONFIGURAÇÕES GERAIS
+============================== */
 
 :root {
     --azul-petroleo: #0F4C5C;
@@ -17,66 +19,106 @@
 }
 
 body {
-    font-family: "Nunito Sans", sans-serif;
+    font-family: "Nunito Sans", Arial, sans-serif;
+    font-size: 19px;
+    line-height: 1.7;
     background-color: var(--branco);
     color: var(--grafite);
-    line-height: 1.6;
 }
 
 h1, h2, h3 {
-    font-family: "Lora", serif;
+    font-family: "Lora", Georgia, serif;
+    line-height: 1.3;
     color: var(--azul-petroleo);
 }
 
-h2 {
-    margin-bottom: 20px;
-}
-
-p {
-    margin-bottom: 15px;
-}
-
-a {
-    text-decoration: none;
-}
-
-/* CABEÇALHO */
-
-header {
-    background-color: var(--azul-petroleo);
-    color: var(--branco);
-    padding: 20px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-}
-
-.logo h1 {
-    color: var(--branco);
-    font-size: 1.6rem;
+h1 {
+    font-size: 2.4rem;
 }
 
 .logo p {
-    margin: 0;
-    font-size: 0.9rem;
+    color: var(--grafite);
+    font-size: 1.3rem;
+    margin-bottom: 0;
+    font-weight: 600;
 }
 
-/* MENU */
+h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
 
+h3 {
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+}
+
+p {
+    margin-bottom: 16px;
+}
+
+a {
+    color: var(--azul-petroleo);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+/* CABEÇALHO */
+header {
+    background-color: var(--branco);
+    color: var(--azul-petroleo);
+    padding: 18px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+    border-bottom: 2px solid var(--azul-petroleo);
+}
+
+/* IDENTIDADE DA CLÍNICA */
+.logo {
+    width: 100%;
+    text-align: center;
+}
+
+.logo h1 {
+    color: var(--azul-petroleo);
+    font-size: 2.2rem;
+    margin-bottom: 2px;
+}
+
+.logo p {
+    color: var(--grafite);
+    font-size: 1.3rem;
+    margin-bottom: 0;
+    font-weight: 600;
+}
+
+/* BOTÃO DO MENU MOBILE */
 #menu-button {
+    display: block;
     background: none;
     border: none;
-    color: var(--branco);
+    color: var(--azul-petroleo);
     font-size: 1.8rem;
     cursor: pointer;
+    padding: 5px 12px;
 }
 
+/* NAVEGAÇÃO */
 nav {
     display: none;
     flex-direction: column;
+    align-items: center;
     width: 100%;
-    margin-top: 15px;
+    gap: 8px;
+    padding: 12px 0;
 }
 
 nav.open {
@@ -84,280 +126,496 @@ nav.open {
 }
 
 nav a {
-    color: var(--branco);
-    padding: 10px;
-    text-align: center;
+    color: var(--grafite);
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 10px 16px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 nav a:hover,
+nav a:focus,
 nav a.active {
-    background-color: var(--azul-claro);
-    color: var(--grafite);
-    border-radius: 5px;
+    background-color: var(--verde-menta);
+    color: var(--azul-petroleo);
 }
 
-/* CONTEÚDO PRINCIPAL */
+
+
+/* ==============================
+   CONTEÚDO PRINCIPAL
+============================== */
 
 main {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 20px;
+    padding: 25px 20px;
 }
 
 section {
-    padding: 40px 20px;
-    margin-bottom: 20px;
-    border-radius: 10px;
+    padding: 45px 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
 }
+
+section h2 {
+    text-align: center;
+}
+
+/* ==============================
+   DESTAQUE PRINCIPAL
+============================== */
 
 .hero {
     background-color: var(--verde-menta);
     text-align: center;
-    padding: 70px 25px;
+    padding: 65px 25px;
 }
 
 .hero h2 {
-    font-size: 2rem;
+    font-size: 2.2rem;
+    margin-bottom: 20px;
 }
 
 .hero p {
-    max-width: 650px;
+    max-width: 750px;
     margin: 0 auto 25px;
+    font-size: 1.35rem;
 }
 
-/* BOTÕES */
+.hero img {
+    width: 100%;
+    max-width: 500px;
+    margin: 30px auto 0;
+    border-radius: 12px;
+}
 
-.btn-agendar {
+/* ==============================
+   BOTÕES
+============================== */
+
+.btn-agendar,
+.btn-link {
     display: inline-block;
     background-color: var(--pessego);
     color: var(--grafite);
-    padding: 12px 25px;
-    border-radius: 25px;
-    font-weight: bold;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 1.05rem;
+    padding: 14px 25px;
+    border-radius: 8px;
+    margin-top: 10px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
-.btn-agendar:hover {
-    background-color: var(--azul-petroleo);
-    color: var(--branco);
+.btn-agendar:hover,
+.btn-link:hover {
+    background-color: var(--azul-claro);
+    transform: translateY(-2px);
 }
 
-.btn-link {
-    display: inline-block;
-    color: var(--azul-petroleo);
-    font-weight: bold;
-    border-bottom: 2px solid var(--azul-claro);
-}
+/* ==============================
+   RESUMOS E DESTAQUES
+============================== */
 
-/* SEÇÕES */
-
-.sobre-resumo {
-    text-align: center;
-}
-
-.servicos-destaque {
+.sobre-resumo,
+.dicas-destaque {
     background-color: var(--verde-menta);
     text-align: center;
 }
 
-#servicos {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 20px;
+.sobre-resumo p,
+.dicas-destaque p {
+    max-width: 850px;
+    margin: 0 auto 20px;
 }
 
-#servicos article {
-    background-color: var(--branco);
-    padding: 25px;
-    border-radius: 10px;
-    border: 1px solid var(--azul-claro);
-}
+/* ==============================
+   CARTÕES E GRIDS
+============================== */
 
-#servicos h3 {
-    margin-bottom: 10px;
-}
-
-.dicas-destaque {
-    text-align: center;
-    background-color: #F5FAF8;
-}
-
-/* RODAPÉ */
-
-footer {
-    background-color: var(--azul-petroleo);
-    color: var(--branco);
-    text-align: center;
-    padding: 25px;
-}
-
-footer p {
-    margin: 5px;
-}
-
-/* ACESSIBILIDADE */
-
-a:focus-visible,
-button:focus-visible {
-    outline: 3px solid var(--pessego);
-    outline-offset: 3px;
-}
-
-
-/* ÁREAS DE ATUAÇÃO */
-
-#areas-atuacao {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 20px;
-}
-
-#areas-atuacao article {
-    background-color: var(--branco);
-    padding: 25px;
-    border-radius: 10px;
-    border: 1px solid var(--azul-claro);
-}
-
-#areas-atuacao h3 {
-    margin-bottom: 10px;
-}
-
-
-/* LISTA DE TRATAMENTOS */
-
+#servicos,
+#areas-atuacao,
 #lista-tratamentos {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 20px;
-    margin-top: 25px;
+    gap: 25px;
+    margin-top: 30px;
 }
 
-#lista-tratamentos article,
+article,
 .ortodontia-card {
     background-color: var(--branco);
-    padding: 25px;
     border: 1px solid var(--azul-claro);
-    border-radius: 10px;
+    border-radius: 12px;
+    padding: 28px;
+    box-shadow: 0 4px 12px rgba(15, 76, 92, 0.08);
 }
 
-#lista-tratamentos h3,
-.ortodontia-card h3 {
-    margin-bottom: 10px;
+article h3 {
+    color: var(--azul-petroleo);
 }
 
-.ortodontia-card {
-    margin-top: 25px;
-    text-align: left;
+article p {
+    font-size: 1.05rem;
+    margin-bottom: 0;
 }
 
-
-/* DICAS DE SAÚDE BUCAL */
-
-#lista-dicas,
-.dica-aparelho {
+/* Cards de dicas: herdam o estilo base de "article" */
+.lista-cards {
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, 1fr);
     gap: 20px;
-    margin-top: 25px;
+    margin-top: 30px;
 }
 
-#lista-dicas article,
-.dica-aparelho article {
-    background-color: var(--branco);
-    padding: 25px;
-    border-radius: 10px;
-    border: 1px solid var(--azul-claro);
-    text-align: left;
+.card-dica {
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-#lista-dicas h3,
-.dica-aparelho h3 {
-    margin-bottom: 10px;
+.card-dica:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(15, 76, 92, 0.16);
+}
+
+.card-dica .icone {
+    display: block;
+    font-size: 2rem;
+    margin-bottom: 8px;
+}
+
+.card-dica h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.nota-orientacao {
+    margin-top: 18px;
+    font-size: 0.85rem;
+    opacity: 0.75;
 }
 
 
-/* FORMULÁRIO DE CONTATO */
+/* ==============================
+   CONTATO E FORMULÁRIO
+============================== */
 
 .contato-section {
-    max-width: 750px;
-    margin: 0 auto 30px;
     background-color: var(--verde-menta);
 }
 
 #contato-form {
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
-    margin-top: 25px;
+    max-width: 750px;
+    margin: 25px auto 0;
+    padding: 30px;
+    background-color: var(--branco);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(15, 76, 92, 0.08);
+    
 }
 
-.form-group {
-    display: flex;
-    flex-direction: column;
-    gap: 7px;
+#contato-form label {
+    display: block;
+    font-weight: 700;
+    margin: 18px 0 7px;
 }
 
-.form-group label {
-    font-weight: bold;
-    color: var(--grafite);
-}
-
-.form-group input,
-.form-group select,
-.form-group textarea {
+#contato-form input,
+#contato-form select,
+#contato-form textarea {
     width: 100%;
-    padding: 12px;
-    border: 1px solid var(--azul-claro);
+    padding: 13px;
+    border: 1px solid #AAB8BD;
     border-radius: 6px;
-    font-family: inherit;
+    font: inherit;
     font-size: 1rem;
     color: var(--grafite);
-    background-color: var(--branco);
 }
 
-.form-group input:focus,
-.form-group select:focus,
-.form-group textarea:focus {
-    outline: 2px solid var(--azul-petroleo);
-    outline-offset: 2px;
-}
-
-.form-group textarea {
+#contato-form textarea {
+    min-height: 150px;
     resize: vertical;
 }
 
-.checkbox-group {
-    flex-direction: row;
-    align-items: flex-start;
-}
-
-.checkbox-group input {
-    width: auto;
-    margin-top: 5px;
-}
-
-.checkbox-group label {
-    font-weight: normal;
+#contato-form input:focus,
+#contato-form select:focus,
+#contato-form textarea:focus {
+    outline: 2px solid var(--azul-petroleo);
+    outline-offset: 2px;
 }
 
 #contato-form button {
     border: none;
     cursor: pointer;
-    font-family: inherit;
-    font-size: 1rem;
-    align-self: flex-start;
 }
 
 #mensagem-status {
-    font-weight: bold;
-    color: var(--azul-petroleo);
+    margin-top: 20px;
+    font-weight: 700;
+    text-align: center;
+}
+
+/* ==============================
+   RODAPÉ
+============================== */
+
+footer {
+    background-color: var(--azul-petroleo);
+    color: var(--branco);
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 1rem;
+}
+
+footer p {
+    margin-bottom: 8px;
+}
+
+/* ==============================
+   ACESSIBILIDADE
+============================== */
+
+:focus-visible {
+    outline: 3px solid var(--pessego);
+    outline-offset: 3px;
+}
+
+
+/* ==============================
+   AJUSTE DE ESPAÇAMENTOS
+============================== */
+
+/* Reduz o espaço do conteúdo principal */
+main {
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+/* Reduz o espaço entre as seções */
+section {
+    padding: 28px 22px;
+    margin-bottom: 14px;
+}
+
+/* Diminui o espaço interno do destaque principal */
+.hero {
+    padding: 38px 22px;
+}
+
+.hero h2 {
+    margin-bottom: 12px;
+}
+
+.hero p {
+    margin-bottom: 15px;
 }
 
 .hero img {
+    margin-top: 18px;
+}
+
+/* Aproxima os títulos dos conteúdos */
+section h2 {
+    margin-bottom: 12px;
+}
+
+/* Reduz espaços dos cartões */
+#servicos,
+#areas-atuacao,
+#lista-tratamentos,
+#lista-dicas,
+.dica-aparelho {
+    gap: 16px;
+    margin-top: 18px;
+}
+
+article,
+.ortodontia-card {
+    padding: 20px;
+}
+
+/* Reduz margens dos textos */
+p {
+    margin-bottom: 10px;
+}
+
+/* Formulário mais compacto */
+#contato-form {
+    margin-top: 15px;
+    padding: 22px;
+}
+
+#contato-form label {
+    margin-top: 12px;
+}
+
+/* Rodapé mais enxuto */
+footer {
+    padding: 20px;
+}
+
+
+.foto-profissional {
     display: block;
     width: 100%;
-    max-width: 500px;
+    max-width: 350px;
     height: auto;
-    margin: 2rem auto;
-    border-radius: 12px;
+    margin: 20px auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.galeria-clinica {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.galeria-clinica figure {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.galeria-clinica img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+
+/* Cartões de tratamentos odontológicos */
+#lista-tratamentos article {
+    border: 1px solid #B8DCD3;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 10px rgba(15, 76, 92, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efeito ao passar o mouse */
+#lista-tratamentos article:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(15, 76, 92, 0.16);
+}
+
+/* Títulos dos cartões */
+#lista-tratamentos article h3 {
+    color: #0F4C5C;
+    margin-bottom: 12px;
+}
+
+/* Cores individuais dos cartões */
+#lista-tratamentos article:nth-child(1) {
+    background-color: #DDF1EC;
+}
+
+#lista-tratamentos article:nth-child(2) {
+    background-color: #E5F2F4;
+}
+
+#lista-tratamentos article:nth-child(3) {
+    background-color: #FCEAE4;
+}
+
+#lista-tratamentos article:nth-child(4) {
+    background-color: #EAF3F0;
+}
+
+#lista-tratamentos article:nth-child(5) {
+    background-color: #F9EDE8;
+}
+
+#lista-tratamentos article:nth-child(6) {
+    background-color: #E8F1F3;
+}
+
+
+/* Cartões de serviços de Ortodontia */
+.ortodontia-servicos {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.ortodontia-servicos article {
+    border: 1px solid rgba(15, 76, 92, 0.15);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 10px rgba(15, 76, 92, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Cores dos cartões */
+.ortodontia-servicos article:nth-child(1) {
+    background-color: #DDF1EC;
+}
+
+.ortodontia-servicos article:nth-child(2) {
+    background-color: #FCEAE4;
+}
+
+/* Efeito ao passar o mouse */
+.ortodontia-servicos article:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(15, 76, 92, 0.16);
+}
+
+/* Títulos */
+.ortodontia-servicos article h3 {
+    color: #0F4C5C;
+    margin-bottom: 12px;
+}
+/* Caixa principal de Ortodontia */
+.dicas-destaque:has(.ortodontia-servicos) {
+    background-color: #FFFFFF;
+}
+
+/* Cores dos cartões internos */
+.ortodontia-servicos article:nth-child(1) {
+    background-color: #DDF1EC;
+}
+
+.ortodontia-servicos article:nth-child(2) {
+    background-color: #FCEAE4;
+}
+
+.contato-section > p {
+    text-align: center;
+}
+
+/* Checkbox de confirmação ao lado do texto */
+#contato-form .checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+#contato-form .checkbox-group input[type="checkbox"] {
+    width: auto;
+    padding: 0;
+    margin-top: 5px;
+    flex-shrink: 0;
+    accent-color: var(--azul-petroleo);
+}
+
+#contato-form .checkbox-group label {
+    display: block;
+    margin: 0;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* Botão centralizado */
+#contato-form button {
+    display: block;
+    margin: 20px auto 0;
 }

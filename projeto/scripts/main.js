@@ -1,7 +1,7 @@
 
 const servicos = [
     {
-        nome: "Limpeza e prevenção",
+        nome: "Limpeza e Prevenção",
         descricao: "Cuidados para manter a saúde dos dentes e gengivas."
     },
     {

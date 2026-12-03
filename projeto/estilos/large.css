@@ -1,48 +1,108 @@
-
-/* TELAS MAIORES */
+/* ==============================
+   TELAS MAIORES
+============================== */
 
 @media screen and (min-width: 700px) {
 
+    /* CABEÇALHO DESKTOP */
     header {
-        flex-wrap: nowrap;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 30px;
+        padding: 22px 5%;
+    }
+
+    .logo {
+        width: auto;
+        text-align: left;
+        flex-shrink: 0;
+    }
+
+    .logo h1 {
+        margin-bottom: 2px;
+        color: var(--azul-petroleo);
+        letter-spacing: normal;
+    }
+
+    .logo p {
+        color: var(--grafite);
+        font-size: 1.3rem;
+        margin-bottom: 0;
+        font-weight: 600;
     }
 
     #menu-button {
         display: none;
     }
 
+    /* MENU DESKTOP */
     nav {
         display: flex;
         flex-direction: row;
         justify-content: flex-end;
         align-items: center;
         width: auto;
-        margin-top: 0;
-        gap: 10px;
+        gap: 8px;
+        padding: 0;
     }
 
     nav a {
-        padding: 10px 15px;
+        font-size: 1rem;
+        padding: 10px 14px;
+        border-radius: 6px;
     }
 
-    .hero {
-        padding: 90px 40px;
+    /* DESTAQUE DO BOTÃO CONTATO */
+    nav a[href="contato.html"] {
+        background-color: var(--azul-petroleo);
+        color: var(--branco);
     }
 
-    .hero h2 {
-        font-size: 2.5rem;
+    nav a[href="contato.html"]:hover {
+        background-color: var(--azul-claro);
+        color: var(--azul-petroleo);
     }
+}
 
-    #servicos {
-        grid-template-columns: repeat(3, 1fr);
-    }
+/* ==============================
+   REGRAS GERAIS (valem para todas as telas, como antes)
+============================== */
 
-    .sobre-resumo,
-    .dicas-destaque {
-        padding: 60px 40px;
-    }
+.logo h1 {
+    font-size: 4rem;
+}
 
-    #areas-atuacao {
+/* CONTEÚDO PRINCIPAL */
+main {
+    padding: 15px 30px;
+}
+
+section {
+    padding: 30px;
+    margin-bottom: 16px;
+}
+
+/* DESTAQUE PRINCIPAL */
+.hero {
+    padding: 45px 35px;
+}
+
+.hero h2 {
+    font-size: 2.4rem;
+}
+
+.hero img {
+    max-width: 420px;
+    margin-top: 20px;
+}
+
+/* CARTÕES */
+#servicos {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+#areas-atuacao {
     grid-template-columns: repeat(2, 1fr);
 }
 
@@ -50,8 +110,50 @@
     grid-template-columns: repeat(3, 1fr);
 }
 
-#lista-dicas,
-.dica-aparelho {
+.lista-cards {
     grid-template-columns: repeat(2, 1fr);
 }
+
+#servicos,
+#areas-atuacao,
+#lista-tratamentos,
+.lista-cards {
+    gap: 18px;
+    margin-top: 18px;
+}
+
+article,
+.ortodontia-card {
+    padding: 20px;
+}
+
+/* RESUMOS */
+.sobre-resumo,
+.dicas-destaque {
+    padding: 30px;
+}
+
+/* FORMULÁRIO */
+#contato-form {
+    padding: 25px;
+}
+
+/* RODAPÉ */
+footer {
+    padding: 22px;
+}
+
+.galeria-clinica {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.ortodontia-servicos {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+/* Só os cards de dicas voltam a 1 coluna em telas pequenas */
+@media (max-width: 699px) {
+    .lista-cards {
+        grid-template-columns: 1fr;
+    }
 }
