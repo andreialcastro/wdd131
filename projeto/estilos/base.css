@@ -33,17 +33,17 @@ h1, h2, h3 {
 }
 
 h1 {
-    font-size: 30px;
+    font-size: 26px;
 }
 
 h2 {
-    font-size: 24px;
-    margin-bottom: 20px;
+    font-size: 21px;
+    margin-bottom: 16px;
 }
 
 h3 {
-    font-size: 18px;
-    margin-bottom: 12px;
+    font-size: 17px;
+    margin-bottom: 10px;
 }
 
 p {
@@ -82,7 +82,7 @@ header {
 
 .logo h1 {
     color: var(--azul-petroleo);
-    font-size: 30px;
+    font-size: 26px;
     margin-bottom: 2px;
 }
 
