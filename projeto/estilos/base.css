@@ -20,7 +20,7 @@
 
 body {
     font-family: "Nunito Sans", Arial, sans-serif;
-    font-size: 14px;
+    font-size: 15px;
     line-height: 1.5;
     background-color: var(--branco);
     color: var(--grafite);
@@ -33,23 +33,16 @@ h1, h2, h3 {
 }
 
 h1 {
-    font-size: 2.4rem;
-}
-
-.logo p {
-    color: var(--grafite);
-    font-size: 1.3rem;
-    margin-bottom: 0;
-    font-weight: 600;
+    font-size: 30px;
 }
 
 h2 {
-    font-size: 2rem;
+    font-size: 24px;
     margin-bottom: 20px;
 }
 
 h3 {
-    font-size: 1.4rem;
+    font-size: 18px;
     margin-bottom: 12px;
 }
 
@@ -89,7 +82,7 @@ header {
 
 .logo h1 {
     color: var(--azul-petroleo);
-    font-size: 2.2rem;
+    font-size: 30px;
     margin-bottom: 2px;
 }
 
