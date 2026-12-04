@@ -47,7 +47,7 @@ h3 {
 }
 
 p {
-    margin-bottom: 16px;
+    margin-bottom: 10px;
 }
 
 a {
@@ -144,17 +144,18 @@ nav a.active {
 main {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 25px 20px;
+    padding: 12px 20px;
 }
 
 section {
-    padding: 45px 25px;
-    margin-bottom: 25px;
+    padding: 28px 22px;
+    margin-bottom: 14px;
     border-radius: 12px;
 }
 
 section h2 {
     text-align: center;
+    margin-bottom: 12px;
 }
 
 /* ==============================
@@ -164,27 +165,26 @@ section h2 {
 .hero {
     background-color: var(--verde-menta);
     text-align: center;
-    padding: 65px 25px;
+    padding: 38px 22px;
 }
 
 .hero h2 {
     font-size: 2.2rem;
-    margin-bottom: 20px;
+    margin-bottom: 12px;
 }
 
 .hero p {
     max-width: 750px;
-    margin: 0 auto 25px;
+    margin: 0 auto 15px;
     font-size: 1.35rem;
 }
 
 .hero img {
     width: 100%;
     max-width: 500px;
-    margin: 30px auto 0;
+    margin: 18px auto 0;
     border-radius: 12px;
 }
-
 /* ==============================
    BOTÕES
 ============================== */
@@ -234,8 +234,8 @@ section h2 {
 #lista-tratamentos {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 25px;
-    margin-top: 30px;
+    gap: 16px;
+    margin-top: 18px;
 }
 
 article,
@@ -243,7 +243,7 @@ article,
     background-color: var(--branco);
     border: 1px solid var(--azul-claro);
     border-radius: 12px;
-    padding: 28px;
+    padding: 20px;
     box-shadow: 0 4px 12px rgba(15, 76, 92, 0.08);
 }
 
@@ -252,7 +252,8 @@ article h3 {
 }
 
 article p {
-    font-size: 1.05rem;
+    font-size: 1.1rem;
+    line-height: 1.5;
     margin-bottom: 0;
 }
 
@@ -302,18 +303,16 @@ article p {
 
 #contato-form {
     max-width: 750px;
-    margin: 25px auto 0;
-    padding: 30px;
+    margin: 15px auto 0;
+    padding: 22px;
     background-color: var(--branco);
     border-radius: 12px;
     box-shadow: 0 4px 12px rgba(15, 76, 92, 0.08);
-    
 }
-
 #contato-form label {
     display: block;
     font-weight: 700;
-    margin: 18px 0 7px;
+    margin: 12px 0 7px;
 }
 
 #contato-form input,
@@ -340,11 +339,6 @@ article p {
     outline-offset: 2px;
 }
 
-#contato-form button {
-    border: none;
-    cursor: pointer;
-}
-
 #mensagem-status {
     margin-top: 20px;
     font-weight: 700;
@@ -359,7 +353,7 @@ footer {
     background-color: var(--azul-petroleo);
     color: var(--branco);
     text-align: center;
-    padding: 30px 20px;
+    padding: 20px;
     font-size: 1rem;
 }
 
@@ -376,83 +370,18 @@ footer p {
     outline-offset: 3px;
 }
 
-
-/* ==============================
-   AJUSTE DE ESPAÇAMENTOS
-============================== */
-
-/* Reduz o espaço do conteúdo principal */
-main {
-    padding-top: 12px;
-    padding-bottom: 12px;
-}
-
-/* Reduz o espaço entre as seções */
-section {
-    padding: 28px 22px;
-    margin-bottom: 14px;
-}
-
-/* Diminui o espaço interno do destaque principal */
-.hero {
-    padding: 38px 22px;
-}
-
-.hero h2 {
-    margin-bottom: 12px;
-}
-
-.hero p {
-    margin-bottom: 15px;
-}
-
-.hero img {
-    margin-top: 18px;
-}
-
-/* Aproxima os títulos dos conteúdos */
-section h2 {
-    margin-bottom: 12px;
-}
-
 /* Reduz espaços dos cartões */
-#servicos,
-#areas-atuacao,
-#lista-tratamentos,
+
 #lista-dicas,
 .dica-aparelho {
     gap: 16px;
     margin-top: 18px;
 }
 
-article,
-.ortodontia-card {
-    padding: 20px;
-}
-
-/* Reduz margens dos textos */
-p {
-    margin-bottom: 10px;
-}
-
 /* Formulário mais compacto */
-#contato-form {
-    margin-top: 15px;
-    padding: 22px;
-}
-
-#contato-form label {
-    margin-top: 12px;
-}
-
-/* Rodapé mais enxuto */
-footer {
-    padding: 20px;
-}
 
 
 .foto-profissional {
-    display: block;
     width: 100%;
     max-width: 350px;
     height: auto;
@@ -501,13 +430,12 @@ footer {
 
 /* Títulos dos cartões */
 #lista-tratamentos article h3 {
-    color: #0F4C5C;
-    margin-bottom: 12px;
+   margin-bottom: 12px;
 }
 
 /* Cores individuais dos cartões */
 #lista-tratamentos article:nth-child(1) {
-    background-color: #DDF1EC;
+    background-color: var(--verde-menta);
 }
 
 #lista-tratamentos article:nth-child(2) {
@@ -564,7 +492,6 @@ footer {
 
 /* Títulos */
 .ortodontia-servicos article h3 {
-    color: #0F4C5C;
     margin-bottom: 12px;
 }
 /* Caixa principal de Ortodontia */
@@ -573,14 +500,6 @@ footer {
 }
 
 /* Cores dos cartões internos */
-.ortodontia-servicos article:nth-child(1) {
-    background-color: #DDF1EC;
-}
-
-.ortodontia-servicos article:nth-child(2) {
-    background-color: #FCEAE4;
-}
-
 .contato-section > p {
     text-align: center;
 }
@@ -612,6 +531,8 @@ footer {
 /* Botão centralizado */
 #contato-form button {
     display: block;
+    border: none;
+    cursor: pointer;
     margin: 20px auto 0;
 }
 
